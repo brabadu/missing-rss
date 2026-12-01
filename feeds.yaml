@@ -50,3 +50,7 @@ feeds:
   - id: dx-newsletter
     title: Engineering Enablement by DX
     url: https://newsletter.getdx.com/archive
+
+  - id: spotify-portal-blog
+    title: Spotify Portal Blog
+    url: https://portal.spotify.com/blog
