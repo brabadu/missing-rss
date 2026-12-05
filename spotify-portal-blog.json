@@ -1,0 +1,91 @@
+{
+  "title": "Spotify Portal Blog",
+  "selectors": {
+    "item": "article",
+    "title": "h2, h3",
+    "link": "a[href]",
+    "date": "time",
+    "description": "p",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "detected_at": "2026-12-01T10:02:32.424Z"
+  },
+  "items": [
+    {
+      "title": "A sneak peek at the Catalog Wizard in Spotify Portal",
+      "link": "https://portal.spotify.com/blog/portal-catalog-wizard",
+      "description": "",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2026-12-01T10:02:32.424Z"
+    },
+    {
+      "title": "The cost of acquisitions: What we learned about engineering from a decade of rapid growth",
+      "link": "https://portal.spotify.com/blog/the-cost-of-acquisitions",
+      "description": "When you acquire another software company, you inherit every decision that the team made before you got there: the code, the tech stack, the architecture, the team structure, and all the conventions nobody wrote down.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "title": "Portal by Spotify cut my Claude Code token usage by 90%",
+      "link": "https://portal.spotify.com/blog/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
+      "description": "Most of what an AI coding agent does for me isn't thinking. It's I/O.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "title": "The Hidden Tax on Your AI Agents",
+      "link": "https://portal.spotify.com/blog/the-hidden-tax-on-your-ai-agents",
+      "description": "AI coding agents solved the generation problem. Code ships faster, more services get built, output goes up. But something else happened that nobody planned for.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2026-08-28T00:00:00.000Z"
+    },
+    {
+      "title": "What we've learned scaling AI coding agents at Spotify",
+      "link": "https://portal.spotify.com/blog/introducing-xirp",
+      "description": "How Spotify built Xirp, a vendor-neutral agentic development environment, and why pairing it with Portal turns organizational context into a multiplier for every agent session.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2026-08-10T00:00:00.000Z"
+    },
+    {
+      "title": "Spotify Portal Is Now Available on AWS Marketplace",
+      "link": "https://portal.spotify.com/blog/portal-aws-marketplace",
+      "description": "AWS customers can now subscribe to Spotify Portal directly through AWS Marketplace, with simplified procurement and billing through their existing AWS account.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2026-07-31T00:00:00.000Z"
+    },
+    {
+      "title": "Backstage-as-a-Service: How Spotify Portal scales Backstage for enterprise teams",
+      "link": "https://portal.spotify.com/blog/backstage-as-a-service-spotify-portal",
+      "description": "What Spotify has learned from running Backstage-as-a-Service — and how those learnings shape the future of Spotify Portal.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2026-02-04T00:00:00.000Z"
+    },
+    {
+      "title": "PagerDuty makes the switch to Spotify Portal",
+      "link": "https://portal.spotify.com/blog/pagerduty-switches-to-spotify-portal",
+      "description": "Watch PagerDuty’s Dave Bresci discuss why they switched from their self-hosted Backstage instance to Spotify Portal.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "title": "Spotify Portal Webinar: Building an IDP for the Future",
+      "link": "https://portal.spotify.com/blog/spotify-portal-webinar-june-2025",
+      "description": "Watch the webinar and see why Spotify Portal is the best IDP for helping you reach your developer experience goals today and tomorrow.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2025-06-09T00:00:00.000Z"
+    },
+    {
+      "title": "Spotify and DX team up to help companies build smarter IDPs",
+      "link": "https://portal.spotify.com/blog/spotify-portal-and-dx",
+      "description": "What happens when you combine the leading DevEx platform with leading developer insights? Smarter, more powerful IDPs.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2025-05-30T00:00:00.000Z"
+    },
+    {
+      "title": "AI knowledge assistant and data plugins coming to Spotify Portal",
+      "link": "https://portal.spotify.com/blog/aika-data-plugins-coming-to-portal",
+      "description": "We use these plugins every day at Spotify — and now they’re coming to Portal. Learn more about AiKA and Data Experience.",
+      "firstSeen": "2026-12-01T10:02:32.424Z",
+      "date": "2025-04-15T00:00:00.000Z"
+    }
+  ]
+}

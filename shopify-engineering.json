@@ -1,0 +1,210 @@
+{
+  "title": "Shopify Engineering",
+  "selectors": {
+    "item": "article.article--index",
+    "title": ".blogPost > div:nth-child(2) > a",
+    "link": ".blogPost > div:nth-child(2) > a",
+    "date": ".blogPost > p",
+    "description": null,
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "detected_at": "2026-12-01T23:53:21.361Z"
+  },
+  "items": [
+    {
+      "title": "Inside Shopify's BFCM war room",
+      "link": "https://shopify.engineering/bfcm-war-room",
+      "description": "",
+      "firstSeen": "2026-12-05T14:21:26.366Z",
+      "date": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "title": "Product option standardization: Making product choices clear to AI",
+      "link": "https://shopify.engineering/option-standardization",
+      "description": "",
+      "firstSeen": "2026-12-05T14:21:26.366Z",
+      "date": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "title": "Inside Shopify’s 2026 BFCM skate game",
+      "link": "https://shopify.engineering/bfcm-skate-game",
+      "description": "",
+      "firstSeen": "2026-12-03T05:01:53.636Z",
+      "date": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "title": "TreeWalker: Avoiding redundant work across rows and trees",
+      "link": "https://shopify.engineering/treewalker",
+      "description": "",
+      "firstSeen": "2026-12-03T05:01:53.636Z",
+      "date": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "title": "Shipping WebMCP tools in storefronts and Checkout",
+      "link": "https://shopify.engineering/webmcp",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "title": "Building secure mobile apps in the agentic era",
+      "link": "https://shopify.engineering/secure-agentic-apps",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "title": "AI & Machine Learning",
+      "link": "https://shopify.engineering/topics/ai-machine-learning",
+      "description": "",
+      "firstSeen": "2026-10-22T20:29:05.773Z",
+      "date": "2026-11-12T00:00:00.000Z"
+    },
+    {
+      "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents",
+      "link": "https://shopify.engineering/cyber-chaos-monkey",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-11-12T00:00:00.000Z"
+    },
+    {
+      "title": "Shopify’s generative discovery model",
+      "link": "https://shopify.engineering/generative-discovery",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "title": "Mobile",
+      "link": "https://shopify.engineering/topics/mobile",
+      "description": "",
+      "firstSeen": "2026-10-22T20:29:05.773Z",
+      "date": "2026-11-10T00:00:00.000Z"
+    },
+    {
+      "title": "How we rebuilt the Shopify app in 12 weeks",
+      "link": "https://shopify.engineering/shopify-app-rebuild",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-11-10T00:00:00.000Z"
+    },
+    {
+      "title": "Reflex: an architecture for building mobile apps with agents",
+      "link": "https://shopify.engineering/reflex",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-11-05T00:00:00.000Z"
+    },
+    {
+      "title": "We gave AI agents a mobile dev environment",
+      "link": "https://shopify.engineering/remote-dev",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-10-22T00:00:00.000Z"
+    },
+    {
+      "title": "How Shopify turns open models into task experts",
+      "link": "https://shopify.engineering/open-model-task-experts",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "title": "Cross-store product clustering across millions of stores",
+      "link": "https://shopify.engineering/catalog-clustering-part-ii",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "title": "Building Overexposed: understanding application exposure",
+      "link": "https://shopify.engineering/overexposed",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-10-19T00:00:00.000Z"
+    },
+    {
+      "title": "ShopGym: Realistic, reproducible sandboxes for shopping agents",
+      "link": "https://shopify.engineering/shopgym",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "title": "Helix: The internal tool powering our Shopify app's native migration",
+      "link": "https://shopify.engineering/helix",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-09-21T00:00:00.000Z"
+    },
+    {
+      "title": "Migrating Shop app from React Native to native",
+      "link": "https://shopify.engineering/shop-app-migration",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "title": "Native is now the future of mobile at Shopify",
+      "link": "https://shopify.engineering/back-to-native",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "title": "How River takes security work from a fix to merge",
+      "link": "https://shopify.engineering/river-vulnerability-remediation",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-09-02T00:00:00.000Z"
+    },
+    {
+      "title": "Gisting: Compressing LLM Agent context to ↑ throughput and ↓ cost",
+      "link": "https://shopify.engineering/gisting",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-08-19T00:00:00.000Z"
+    },
+    {
+      "title": "How we raised mobile end-to-end test stability to 98%",
+      "link": "https://shopify.engineering/mobile-e2e-testing",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-08-12T00:00:00.000Z"
+    },
+    {
+      "title": "Sidekick's continual learning loop",
+      "link": "https://shopify.engineering/sidekicks-continual-learning-loop",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-08-05T00:00:00.000Z"
+    },
+    {
+      "title": "Building an agentic harness that outlasts the model",
+      "link": "https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model",
+      "description": "",
+      "firstSeen": "2026-12-01T23:53:21.361Z",
+      "date": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "title": "Apps",
+      "link": "https://shopify.engineering/topics/apps",
+      "description": "",
+      "firstSeen": "2026-10-22T20:29:05.773Z",
+      "date": "2026-07-16T00:00:00.000Z"
+    },
+    {
+      "title": "Culture",
+      "link": "https://shopify.engineering/topics/culture",
+      "description": "",
+      "firstSeen": "2026-10-22T20:29:05.773Z",
+      "date": "2026-07-14T00:00:00.000Z"
+    },
+    {
+      "title": "Infrastructure",
+      "link": "https://shopify.engineering/topics/infrastructure",
+      "description": "",
+      "firstSeen": "2026-10-22T20:29:05.773Z",
+      "date": "2026-05-28T00:00:00.000Z"
+    }
+  ]
+}
