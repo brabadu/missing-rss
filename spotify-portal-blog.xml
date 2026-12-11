@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Spotify Portal Blog</title>
+    <link>https://portal.spotify.com/blog</link>
+    <description>Unofficial RSS feed for https://portal.spotify.com/blog</description>
+    <atom:link href="https://brabadu.github.io/missing-rss/spotify-portal-blog.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Fri, 11 Dec 2026 21:58:25 GMT</lastBuildDate>
+    <item>
+      <title>Our AI agents broke our rules 83% of the time. This is the reason why.</title>
+      <link>https://portal.spotify.com/blog/agents-broke-our-rules</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/agents-broke-our-rules</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In a half-migrated codebase, AI agents trusted the surrounding code over our written rules. Here is what we measured, what it cost, and how finishing migrations fixes it.</description>
+    </item>
+    <item>
+      <title>Spotify Portal Is Now Available on Azure Marketplace</title>
+      <link>https://portal.spotify.com/blog/portal-azure-marketplace</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/portal-azure-marketplace</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Azure customers can now purchase Spotify Portal through Azure Marketplace, with qualifying purchases counting toward their Microsoft Azure Consumption Commitment (MACC).</description>
+    </item>
+    <item>
+      <title>A sneak peek at the Catalog Wizard in Spotify Portal</title>
+      <link>https://portal.spotify.com/blog/portal-catalog-wizard</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/portal-catalog-wizard</guid>
+      <pubDate>Tue, 01 Dec 2026 10:02:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>The cost of acquisitions: What we learned about engineering from a decade of rapid growth</title>
+      <link>https://portal.spotify.com/blog/the-cost-of-acquisitions</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/the-cost-of-acquisitions</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>When you acquire another software company, you inherit every decision that the team made before you got there: the code, the tech stack, the architecture, the team structure, and all the conventions nobody wrote down.</description>
+    </item>
+    <item>
+      <title>Portal by Spotify cut my Claude Code token usage by 90%</title>
+      <link>https://portal.spotify.com/blog/portal-by-spotify-cut-my-claude-code-token-usage-by-90</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/portal-by-spotify-cut-my-claude-code-token-usage-by-90</guid>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Most of what an AI coding agent does for me isn't thinking. It's I/O.</description>
+    </item>
+    <item>
+      <title>The Hidden Tax on Your AI Agents</title>
+      <link>https://portal.spotify.com/blog/the-hidden-tax-on-your-ai-agents</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/the-hidden-tax-on-your-ai-agents</guid>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+      <description>AI coding agents solved the generation problem. Code ships faster, more services get built, output goes up. But something else happened that nobody planned for.</description>
+    </item>
+    <item>
+      <title>What we've learned scaling AI coding agents at Spotify</title>
+      <link>https://portal.spotify.com/blog/introducing-xirp</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/introducing-xirp</guid>
+      <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
+      <description>How Spotify built Xirp, a vendor-neutral agentic development environment, and why pairing it with Portal turns organizational context into a multiplier for every agent session.</description>
+    </item>
+    <item>
+      <title>Spotify Portal Is Now Available on AWS Marketplace</title>
+      <link>https://portal.spotify.com/blog/portal-aws-marketplace</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/portal-aws-marketplace</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
+      <description>AWS customers can now subscribe to Spotify Portal directly through AWS Marketplace, with simplified procurement and billing through their existing AWS account.</description>
+    </item>
+    <item>
+      <title>Backstage-as-a-Service: How Spotify Portal scales Backstage for enterprise teams</title>
+      <link>https://portal.spotify.com/blog/backstage-as-a-service-spotify-portal</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/backstage-as-a-service-spotify-portal</guid>
+      <pubDate>Wed, 04 Feb 2026 00:00:00 GMT</pubDate>
+      <description>What Spotify has learned from running Backstage-as-a-Service — and how those learnings shape the future of Spotify Portal.</description>
+    </item>
+    <item>
+      <title>PagerDuty makes the switch to Spotify Portal</title>
+      <link>https://portal.spotify.com/blog/pagerduty-switches-to-spotify-portal</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/pagerduty-switches-to-spotify-portal</guid>
+      <pubDate>Mon, 16 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Watch PagerDuty’s Dave Bresci discuss why they switched from their self-hosted Backstage instance to Spotify Portal.</description>
+    </item>
+    <item>
+      <title>Spotify Portal Webinar: Building an IDP for the Future</title>
+      <link>https://portal.spotify.com/blog/spotify-portal-webinar-june-2025</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/spotify-portal-webinar-june-2025</guid>
+      <pubDate>Mon, 09 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Watch the webinar and see why Spotify Portal is the best IDP for helping you reach your developer experience goals today and tomorrow.</description>
+    </item>
+    <item>
+      <title>Spotify and DX team up to help companies build smarter IDPs</title>
+      <link>https://portal.spotify.com/blog/spotify-portal-and-dx</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/spotify-portal-and-dx</guid>
+      <pubDate>Fri, 30 May 2025 00:00:00 GMT</pubDate>
+      <description>What happens when you combine the leading DevEx platform with leading developer insights? Smarter, more powerful IDPs.</description>
+    </item>
+    <item>
+      <title>AI knowledge assistant and data plugins coming to Spotify Portal</title>
+      <link>https://portal.spotify.com/blog/aika-data-plugins-coming-to-portal</link>
+      <guid isPermaLink="true">https://portal.spotify.com/blog/aika-data-plugins-coming-to-portal</guid>
+      <pubDate>Tue, 15 Apr 2025 00:00:00 GMT</pubDate>
+      <description>We use these plugins every day at Spotify — and now they’re coming to Portal. Learn more about AiKA and Data Experience.</description>
+    </item>
+  </channel>
+</rss>

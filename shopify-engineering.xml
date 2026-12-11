@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Shopify Engineering</title>
+    <link>https://shopify.engineering/latest</link>
+    <description>Unofficial RSS feed for https://shopify.engineering/latest</description>
+    <atom:link href="https://brabadu.github.io/missing-rss/shopify-engineering.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Fri, 11 Dec 2026 21:58:07 GMT</lastBuildDate>
+    <item>
+      <title>Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust</title>
+      <link>https://shopify.engineering/rust</link>
+      <guid isPermaLink="true">https://shopify.engineering/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inside Shopify's BFCM war room</title>
+      <link>https://shopify.engineering/bfcm-war-room</link>
+      <guid isPermaLink="true">https://shopify.engineering/bfcm-war-room</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Product option standardization: Making product choices clear to AI</title>
+      <link>https://shopify.engineering/option-standardization</link>
+      <guid isPermaLink="true">https://shopify.engineering/option-standardization</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Shopify’s 2026 BFCM skate game</title>
+      <link>https://shopify.engineering/bfcm-skate-game</link>
+      <guid isPermaLink="true">https://shopify.engineering/bfcm-skate-game</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>TreeWalker: Avoiding redundant work across rows and trees</title>
+      <link>https://shopify.engineering/treewalker</link>
+      <guid isPermaLink="true">https://shopify.engineering/treewalker</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Shipping WebMCP tools in storefronts and Checkout</title>
+      <link>https://shopify.engineering/webmcp</link>
+      <guid isPermaLink="true">https://shopify.engineering/webmcp</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Building secure mobile apps in the agentic era</title>
+      <link>https://shopify.engineering/secure-agentic-apps</link>
+      <guid isPermaLink="true">https://shopify.engineering/secure-agentic-apps</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI &amp; Machine Learning</title>
+      <link>https://shopify.engineering/topics/ai-machine-learning</link>
+      <guid isPermaLink="true">https://shopify.engineering/topics/ai-machine-learning</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cyber Chaos Monkey: Staying ahead of security threats with AI agents</title>
+      <link>https://shopify.engineering/cyber-chaos-monkey</link>
+      <guid isPermaLink="true">https://shopify.engineering/cyber-chaos-monkey</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Shopify’s generative discovery model</title>
+      <link>https://shopify.engineering/generative-discovery</link>
+      <guid isPermaLink="true">https://shopify.engineering/generative-discovery</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mobile</title>
+      <link>https://shopify.engineering/topics/mobile</link>
+      <guid isPermaLink="true">https://shopify.engineering/topics/mobile</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How we rebuilt the Shopify app in 12 weeks</title>
+      <link>https://shopify.engineering/shopify-app-rebuild</link>
+      <guid isPermaLink="true">https://shopify.engineering/shopify-app-rebuild</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Reflex: an architecture for building mobile apps with agents</title>
+      <link>https://shopify.engineering/reflex</link>
+      <guid isPermaLink="true">https://shopify.engineering/reflex</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>We gave AI agents a mobile dev environment</title>
+      <link>https://shopify.engineering/remote-dev</link>
+      <guid isPermaLink="true">https://shopify.engineering/remote-dev</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How Shopify turns open models into task experts</title>
+      <link>https://shopify.engineering/open-model-task-experts</link>
+      <guid isPermaLink="true">https://shopify.engineering/open-model-task-experts</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cross-store product clustering across millions of stores</title>
+      <link>https://shopify.engineering/catalog-clustering-part-ii</link>
+      <guid isPermaLink="true">https://shopify.engineering/catalog-clustering-part-ii</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Building Overexposed: understanding application exposure</title>
+      <link>https://shopify.engineering/overexposed</link>
+      <guid isPermaLink="true">https://shopify.engineering/overexposed</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ShopGym: Realistic, reproducible sandboxes for shopping agents</title>
+      <link>https://shopify.engineering/shopgym</link>
+      <guid isPermaLink="true">https://shopify.engineering/shopgym</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Helix: The internal tool powering our Shopify app's native migration</title>
+      <link>https://shopify.engineering/helix</link>
+      <guid isPermaLink="true">https://shopify.engineering/helix</guid>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Migrating Shop app from React Native to native</title>
+      <link>https://shopify.engineering/shop-app-migration</link>
+      <guid isPermaLink="true">https://shopify.engineering/shop-app-migration</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Native is now the future of mobile at Shopify</title>
+      <link>https://shopify.engineering/back-to-native</link>
+      <guid isPermaLink="true">https://shopify.engineering/back-to-native</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How River takes security work from a fix to merge</title>
+      <link>https://shopify.engineering/river-vulnerability-remediation</link>
+      <guid isPermaLink="true">https://shopify.engineering/river-vulnerability-remediation</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gisting: Compressing LLM Agent context to ↑ throughput and ↓ cost</title>
+      <link>https://shopify.engineering/gisting</link>
+      <guid isPermaLink="true">https://shopify.engineering/gisting</guid>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How we raised mobile end-to-end test stability to 98%</title>
+      <link>https://shopify.engineering/mobile-e2e-testing</link>
+      <guid isPermaLink="true">https://shopify.engineering/mobile-e2e-testing</guid>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sidekick's continual learning loop</title>
+      <link>https://shopify.engineering/sidekicks-continual-learning-loop</link>
+      <guid isPermaLink="true">https://shopify.engineering/sidekicks-continual-learning-loop</guid>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Building an agentic harness that outlasts the model</title>
+      <link>https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model</link>
+      <guid isPermaLink="true">https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model</guid>
+      <pubDate>Wed, 29 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Apps</title>
+      <link>https://shopify.engineering/topics/apps</link>
+      <guid isPermaLink="true">https://shopify.engineering/topics/apps</guid>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Culture</title>
+      <link>https://shopify.engineering/topics/culture</link>
+      <guid isPermaLink="true">https://shopify.engineering/topics/culture</guid>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Infrastructure</title>
+      <link>https://shopify.engineering/topics/infrastructure</link>
+      <guid isPermaLink="true">https://shopify.engineering/topics/infrastructure</guid>
+      <pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
