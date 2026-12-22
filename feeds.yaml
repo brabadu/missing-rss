@@ -54,3 +54,7 @@ feeds:
   - id: spotify-portal-blog
     title: Spotify Portal Blog
     url: https://portal.spotify.com/blog
+
+  - id: langchain-blog
+    title: LangChain Blog
+    url: https://www.langchain.com/blog
