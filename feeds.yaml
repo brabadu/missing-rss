@@ -54,3 +54,7 @@ feeds:
   - id: spotify-portal-blog
     title: Spotify Portal Blog
     url: https://portal.spotify.com/blog
+
+  - id: agent-swarm-blog
+    title: Agent Swarm Blog
+    url: https://www.agent-swarm.dev/blog
