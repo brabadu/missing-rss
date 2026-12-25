@@ -1,0 +1,322 @@
+{
+  "title": "Agent Swarm Blog",
+  "selectors": {
+    "item": "article.group",
+    "title": "h2",
+    "link": "a",
+    "date": "a > div:first-child > span:first-child",
+    "description": "p",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "detected_at": "2026-12-24T13:41:21.813Z"
+  },
+  "items": [
+    {
+      "title": "Burn the subscription, keep the faster agent-fs",
+      "link": "https://www.agent-swarm.dev/blog/one-day-faster-agent-fs",
+      "description": "Our agents merged 86 pull requests into agent-fs on Christmas Eve, 52 of them for speed. This is the chat, hour by hour.",
+      "firstSeen": "2026-12-25T12:12:58.993Z",
+      "date": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "title": "What are the best alternatives to Dust and Town for company-wide AI agents?",
+      "link": "https://www.agent-swarm.dev/blog/omnia/alternatives-dust-town-teamwork-agents",
+      "description": "A sourced comparison of Dust, Town and seven alternatives: who shares memory, what you can export when you leave, licence, self-hosting and price, read 2026-12-24.",
+      "firstSeen": "2026-12-25T12:12:58.993Z",
+      "date": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "title": "A year of building Agent Swarm with Agent Swarm",
+      "link": "https://www.agent-swarm.dev/blog/a-year-of-agent-swarm",
+      "description": "Our swarm took on 86,507 tasks in 2026. Its agents reviewed their own code and helped move the 87 GB database that holds their memories.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "AI SaaS bloatware: what to keep, consolidate or retire",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-saas-bloatware",
+      "description": "A test for AI features and tools that cost review time without serving a workflow, plus a decision table for keeping, consolidating or retiring them.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "title": "SQLite to PostgreSQL in 6 Days: A Timeline",
+      "link": "https://www.agent-swarm.dev/blog/sqlite-to-postgres-in-six-days",
+      "description": "The log of 6 days: a swarm writes a PostgreSQL storage engine in one weekend, we copy 24 million rows 3 times, switch production at 01:44, and get the first error at 01:46.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "title": "Flowise alternatives and migration for production teams",
+      "link": "https://www.agent-swarm.dev/blog/omnia/flowise-alternatives-migration",
+      "description": "Flowise froze its code, archived the repo and ended support. A sourced decision table, a migration inventory and a bounded trial.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "title": "How to Iterate on Videos With AI: 36 Comments, 8 Cuts, One Night",
+      "link": "https://www.agent-swarm.dev/blog/how-to-iterate-on-videos-with-ai",
+      "description": "An agent can render a video but cannot see what you see in it. This is the review loop we used to cut our LEGO-style short again in one night, and the free tool the agent built for it in seven minutes.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "title": "How to review CRM pipeline data before a forecast",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-pipeline-data-quality-review",
+      "description": "A scheduled, read-only check of authorized CRM records that flags missing or contradictory fields, with an evidence-linked list a person verifies.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "How AI agents route employee access requests to approvers",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-employee-access-request-handoffs",
+      "description": "Agent Swarm prepares and routes employee access requests and pauses for a named person's approval, while IT provisions and no agent grants access.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "How AI agents prepare security questionnaire answers",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-security-questionnaire-workflow",
+      "description": "An illustrative workflow for source-backed answers to customer security questionnaires, with sales and security owning every submission.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "How to prepare a supplier renewal decision with AI agents",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-supplier-renewal-decision",
+      "description": "A scheduled, human-approved way to assemble a supplier renewal briefing from the agreement, its amendments and permitted performance evidence.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "Shared AI agents for customer onboarding handoffs",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-customer-onboarding-handoffs",
+      "description": "How a team coordinates an onboarding handoff from sales to delivery with one shared account record, an agent-drafted brief, and a person approving every send.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "How AI agents help investigate failed payments",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-failed-payment-investigation",
+      "description": "Assemble billing and support context for a failed customer payment into an evidence-linked brief, with a person deciding every step.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "How to track changes to external rules your team relies on",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-external-policy-change-review",
+      "description": "A scheduled check records one public policy page, flags the text that changed in code, and sends a source-linked brief to the person who decides what applies.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "How to test an AI agent workflow before you rely on it",
+      "link": "https://www.agent-swarm.dev/blog/omnia/evaluate-ai-agent-operations-pilot",
+      "description": "A test method for one recurring AI agent workflow: a named owner, pass and fail criteria, exception cases and a worksheet, before you depend on it.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "How AI agents investigate booking discrepancies across systems",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-booking-exception-triage",
+      "description": "A scheduled check across your booking systems, an agent that gathers evidence on each flagged booking, and a named owner who decides.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "Post-Incident Business Impact Review: A Source-Linked Record",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-incident-business-impact-review",
+      "description": "How engineering and operations assemble a customer impact record after an outage, with a source on every line and a person making every call.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "Turning customer feedback into product decisions",
+      "link": "https://www.agent-swarm.dev/blog/omnia/ai-customer-feedback-product-decisions",
+      "description": "Group recurring customer problems across support records and call notes, with the excerpt behind each theme and a product owner deciding.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "title": "We shifted 52% of our token spending to scripts",
+      "link": "https://www.agent-swarm.dev/blog/automation-savings",
+      "description": "In a month, that was $17k, and 450 agent hours saved",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "title": "How small companies use AI to run operations: a field guide",
+      "link": "https://www.agent-swarm.dev/blog/omnia/small-companies-ai-operations-field-guide",
+      "description": "Bookline's booking agents and our own swarm: what each proves, and where the numbers stop.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-05T00:00:00.000Z"
+    },
+    {
+      "title": "Technology as an Operations Moat for Lean Companies",
+      "link": "https://www.agent-swarm.dev/blog/omnia/technology-operations-moat",
+      "description": "How a lean company builds an operations moat with technology: capture repeated work in owned workflows, and keep context and skills as they accumulate.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-11-05T00:00:00.000Z"
+    },
+    {
+      "title": "Which Self-Hosted Agent Platform Fits a Team",
+      "link": "https://www.agent-swarm.dev/blog/omnia/choose-self-hosted-agent-platform-for-teams",
+      "description": "A dated, sourced rule for a team buying a self-hosted agent platform: how six products differ on shared context and worker isolation.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "title": "How we got to 60% deterministic dreaming.",
+      "link": "https://www.agent-swarm.dev/blog/our-agents-dream-every-night",
+      "description": "We’ve been battle testing our new dreaming functionality for over a month. At this point, 26 of 41 steps are scripts.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-28T00:00:00.000Z"
+    },
+    {
+      "title": "$40m is the total Spanish OSS Exit Market.",
+      "link": "https://www.agent-swarm.dev/blog/spain-open-source-companies-zero-unicorns",
+      "description": "tl;dr: That's 0.05% vs US, and 0.13% vs EU. Is it because of investment?",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-26T00:00:00.000Z"
+    },
+    {
+      "title": "Two small models triage every PR",
+      "link": "https://www.agent-swarm.dev/blog/two-models-triage-every-pr",
+      "description": "Clairic and Jev triage every pull request, and a coding agent reviews only what they flag. About $0.02 and 30 seconds per PR, across 14 real PRs.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "title": "What if Devin is down?",
+      "link": "https://www.agent-swarm.dev/blog/what-if-devin-is-down",
+      "description": "Devin Oncall is one AI on-call vendor. Open Oncall adds a secondary: open source, self-hosted, any harness, any model.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-16T00:00:00.000Z"
+    },
+    {
+      "title": "Multiplayer AI: Definition, Distinctions, and Setup",
+      "link": "https://www.agent-swarm.dev/blog/omnia/multiplayer-ai",
+      "description": "Multiplayer AI means several people using the same agents against one shared context, with identity, permissions and review. Here is how to set it up.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-13T00:00:00.000Z"
+    },
+    {
+      "title": "How to Avoid Vendor Lock-In for Coding Agents: A Layer-by-Layer Exit Test",
+      "link": "https://www.agent-swarm.dev/blog/omnia/avoid-coding-agent-lock-in",
+      "description": "Coding-agent lock-in lives in the context layers, not the model. Audit eight layers, run the exit test, and keep memory and traces exportable.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-10T00:00:00.000Z"
+    },
+    {
+      "title": "We Deleted --resume: A Bounded Preamble Beats Session Resume",
+      "link": "https://www.agent-swarm.dev/blog/deep-dive-context-preamble-session-resume",
+      "description": "Why Agent Swarm dropped claude --resume and codex.resumeThread for an approximately 2,000-token context preamble that survives container restarts and harness re-routing.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-07T00:00:00.000Z"
+    },
+    {
+      "title": "Shared-Context AI Agents: Patterns, Risks, and Setup",
+      "link": "https://www.agent-swarm.dev/blog/omnia/shared-context-ai-agents",
+      "description": "What shared-context AI agents are, how shared context differs from memory and private state, the risks, and how to run governed sharing.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-07T00:00:00.000Z"
+    },
+    {
+      "title": "Your Agents Write the Titles Your Trackers Read",
+      "link": "https://www.agent-swarm.dev/blog/deep-dive-agent-artifacts-privacy-leak",
+      "description": "An IMDEA audit of 9 AI chat services found trackers receiving titles, permalinks and screenshots, not just prompts. Agent swarms multiply those artifacts.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-05T00:00:00.000Z"
+    },
+    {
+      "title": "Self-Hosted AI Agent Platforms: 12 Options, Checked",
+      "link": "https://www.agent-swarm.dev/blog/best-open-source-ai-agent-platforms-self-host",
+      "description": "Twelve self-hosted AI agent platforms. Eleven are open source, one is labeled source-available. Licenses and release dates checked November 2026.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-10-02T00:00:00.000Z"
+    },
+    {
+      "title": "A TLA+ Playbook for Your Scheduler, Queue or Retry Loop",
+      "link": "https://www.agent-swarm.dev/blog/tla-plus-races-agent-swarm",
+      "description": "Five steps, one prompt each: model a concurrent subsystem in TLA+, calibrate it on bugs you already fixed, turn every counterexample into a failing test, and keep the spec true with a daily swarm workflow. Our run found ten reproduced counterexamples across seven root causes in a day.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-09-29T00:00:00.000Z"
+    },
+    {
+      "title": "We Rebuilt Linear's “Loops updates” Clip as a Swarm Video in Eight Rounds",
+      "link": "https://www.agent-swarm.dev/blog/linear-loops-video-replica",
+      "description": "Three video models read Linear's motion-design teaser; the two Gemini models called the 3D scene 2D until 7.5s. A frame-by-frame check caught it. The replica is 858 frames of Remotion and three.js, reviewed eight times.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-09-25T00:00:00.000Z"
+    },
+    {
+      "title": "TasteLabs Found Design Drift in Our Own Sites",
+      "link": "https://www.agent-swarm.dev/blog/tastelabs-design-drift",
+      "description": "Our landing sites had three amber ramps, 34 untokenized brand-color literals, and no BRAND.md files. One fix PR has merged; one is still open.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-09-16T00:00:00.000Z"
+    },
+    {
+      "title": "Multi-Agent Orchestration: The Production Architect's Guide",
+      "link": "https://www.agent-swarm.dev/blog/multi-agent-orchestration",
+      "description": "Core components of a production AI agent architecture, from orchestrator to human escalation, mapped to Agent Swarm docs and operator responsibilities.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-08-10T00:00:00.000Z"
+    },
+    {
+      "title": "25 MIT-licensed open-source projects worth tracking for agent infrastructure",
+      "link": "https://www.agent-swarm.dev/blog/25-foss-repos-agentic-infra",
+      "description": "25 MIT-licensed agent-infrastructure repos with outsized, rising attention among 655 agent-swarm stargazers. Stars and activity checked 2026-10-10.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "title": "26 Tool Calls, One Script, $0.02: Measuring “Code Mode” in Production",
+      "link": "https://www.agent-swarm.dev/blog/code-mode-token-savings",
+      "description": "Our session rubric already tells agents: past ten items, write a script instead of N tool calls. We measured what that's worth on one production job, and where the savings stop.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-07-08T00:00:00.000Z"
+    },
+    {
+      "title": "An AI-Native Company OS Is Owned, Not Rented",
+      "link": "https://www.agent-swarm.dev/blog/a-frontier-model-is-rented-a-swarm-is-owned",
+      "description": "An AI native company OS is owned, not rented: the durable IP is the learning loop on top of models — memory, skills, workflows, traces, agents.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "title": "Is Grep All You Need? What a New Paper Taught Us About Agent Memory",
+      "link": "https://www.agent-swarm.dev/blog/is-grep-all-you-need-agent-memory",
+      "description": "A PwC paper benchmarked grep against vector retrieval in agent harnesses. It matched the exact memory-search failure mode we had just fixed in Agent Swarm.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-06-10T00:00:00.000Z"
+    },
+    {
+      "title": "Right-sizing Your Agent Swarm: What Container CPU and RAM Graphs Are Really Telling You",
+      "link": "https://www.agent-swarm.dev/blog/right-sizing-agent-swarm-containers",
+      "description": "A straight-line CPU climb and a coder worker stuck near 1.1 GB looked like production problems. They were metric interpretation traps. Here are the sizing numbers we actually run.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-06-07T00:00:00.000Z"
+    },
+    {
+      "title": "Script Workflows: Durable One-off Runs for Agent Work",
+      "link": "https://www.agent-swarm.dev/blog/script-workflows-durable-one-off-runs",
+      "description": "A workflow's power for one ad-hoc job: launch a TypeScript run, journal every step, replay instead of restarting, and compose the reusable swarm scripts every agent gets by default.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-06-04T00:00:00.000Z"
+    },
+    {
+      "title": "Parallel Agents in Production: Pools, Routing, Dependencies",
+      "link": "https://www.agent-swarm.dev/blog/task-delegation-architecture",
+      "description": "How we run parallel agents in production: task pools, dependency graphs, and offer/accept routing across 6 agents. Lessons from 3,000+ tasks.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-03-30T00:00:00.000Z"
+    },
+    {
+      "title": "Openfort Hackathon: Teaching Agents to Pay",
+      "link": "https://www.agent-swarm.dev/blog/openfort-hackathon",
+      "description": "We shipped x402 payment capability into Agent Swarm — our AI agents can now autonomously pay for API services using crypto. Here's how we built it in a day.",
+      "firstSeen": "2026-12-24T13:41:21.813Z",
+      "date": "2026-02-28T00:00:00.000Z"
+    }
+  ]
+}

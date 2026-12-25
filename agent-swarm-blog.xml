@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Agent Swarm Blog</title>
+    <link>https://www.agent-swarm.dev/blog</link>
+    <description>Unofficial RSS feed for https://www.agent-swarm.dev/blog</description>
+    <atom:link href="https://brabadu.github.io/missing-rss/agent-swarm-blog.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Fri, 25 Dec 2026 12:12:58 GMT</lastBuildDate>
+    <item>
+      <title>Burn the subscription, keep the faster agent-fs</title>
+      <link>https://www.agent-swarm.dev/blog/one-day-faster-agent-fs</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/one-day-faster-agent-fs</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Our agents merged 86 pull requests into agent-fs on Christmas Eve, 52 of them for speed. This is the chat, hour by hour.</description>
+    </item>
+    <item>
+      <title>What are the best alternatives to Dust and Town for company-wide AI agents?</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/alternatives-dust-town-teamwork-agents</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/alternatives-dust-town-teamwork-agents</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A sourced comparison of Dust, Town and seven alternatives: who shares memory, what you can export when you leave, licence, self-hosting and price, read 2026-12-24.</description>
+    </item>
+    <item>
+      <title>A year of building Agent Swarm with Agent Swarm</title>
+      <link>https://www.agent-swarm.dev/blog/a-year-of-agent-swarm</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/a-year-of-agent-swarm</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Our swarm took on 86,507 tasks in 2026. Its agents reviewed their own code and helped move the 87 GB database that holds their memories.</description>
+    </item>
+    <item>
+      <title>AI SaaS bloatware: what to keep, consolidate or retire</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-saas-bloatware</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-saas-bloatware</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A test for AI features and tools that cost review time without serving a workflow, plus a decision table for keeping, consolidating or retiring them.</description>
+    </item>
+    <item>
+      <title>SQLite to PostgreSQL in 6 Days: A Timeline</title>
+      <link>https://www.agent-swarm.dev/blog/sqlite-to-postgres-in-six-days</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/sqlite-to-postgres-in-six-days</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The log of 6 days: a swarm writes a PostgreSQL storage engine in one weekend, we copy 24 million rows 3 times, switch production at 01:44, and get the first error at 01:46.</description>
+    </item>
+    <item>
+      <title>Flowise alternatives and migration for production teams</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/flowise-alternatives-migration</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/flowise-alternatives-migration</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Flowise froze its code, archived the repo and ended support. A sourced decision table, a migration inventory and a bounded trial.</description>
+    </item>
+    <item>
+      <title>How to Iterate on Videos With AI: 36 Comments, 8 Cuts, One Night</title>
+      <link>https://www.agent-swarm.dev/blog/how-to-iterate-on-videos-with-ai</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/how-to-iterate-on-videos-with-ai</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>An agent can render a video but cannot see what you see in it. This is the review loop we used to cut our LEGO-style short again in one night, and the free tool the agent built for it in seven minutes.</description>
+    </item>
+    <item>
+      <title>How to review CRM pipeline data before a forecast</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-pipeline-data-quality-review</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-pipeline-data-quality-review</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A scheduled, read-only check of authorized CRM records that flags missing or contradictory fields, with an evidence-linked list a person verifies.</description>
+    </item>
+    <item>
+      <title>How AI agents route employee access requests to approvers</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-employee-access-request-handoffs</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-employee-access-request-handoffs</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Agent Swarm prepares and routes employee access requests and pauses for a named person's approval, while IT provisions and no agent grants access.</description>
+    </item>
+    <item>
+      <title>How AI agents prepare security questionnaire answers</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-security-questionnaire-workflow</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-security-questionnaire-workflow</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>An illustrative workflow for source-backed answers to customer security questionnaires, with sales and security owning every submission.</description>
+    </item>
+    <item>
+      <title>How to prepare a supplier renewal decision with AI agents</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-supplier-renewal-decision</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-supplier-renewal-decision</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A scheduled, human-approved way to assemble a supplier renewal briefing from the agreement, its amendments and permitted performance evidence.</description>
+    </item>
+    <item>
+      <title>Shared AI agents for customer onboarding handoffs</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-customer-onboarding-handoffs</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-customer-onboarding-handoffs</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How a team coordinates an onboarding handoff from sales to delivery with one shared account record, an agent-drafted brief, and a person approving every send.</description>
+    </item>
+    <item>
+      <title>How AI agents help investigate failed payments</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-failed-payment-investigation</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-failed-payment-investigation</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Assemble billing and support context for a failed customer payment into an evidence-linked brief, with a person deciding every step.</description>
+    </item>
+    <item>
+      <title>How to track changes to external rules your team relies on</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-external-policy-change-review</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-external-policy-change-review</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A scheduled check records one public policy page, flags the text that changed in code, and sends a source-linked brief to the person who decides what applies.</description>
+    </item>
+    <item>
+      <title>How to test an AI agent workflow before you rely on it</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/evaluate-ai-agent-operations-pilot</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/evaluate-ai-agent-operations-pilot</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A test method for one recurring AI agent workflow: a named owner, pass and fail criteria, exception cases and a worksheet, before you depend on it.</description>
+    </item>
+    <item>
+      <title>How AI agents investigate booking discrepancies across systems</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-booking-exception-triage</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-booking-exception-triage</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A scheduled check across your booking systems, an agent that gathers evidence on each flagged booking, and a named owner who decides.</description>
+    </item>
+    <item>
+      <title>Post-Incident Business Impact Review: A Source-Linked Record</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-incident-business-impact-review</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-incident-business-impact-review</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How engineering and operations assemble a customer impact record after an outage, with a source on every line and a person making every call.</description>
+    </item>
+    <item>
+      <title>Turning customer feedback into product decisions</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/ai-customer-feedback-product-decisions</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/ai-customer-feedback-product-decisions</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Group recurring customer problems across support records and call notes, with the excerpt behind each theme and a product owner deciding.</description>
+    </item>
+    <item>
+      <title>We shifted 52% of our token spending to scripts</title>
+      <link>https://www.agent-swarm.dev/blog/automation-savings</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/automation-savings</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>In a month, that was $17k, and 450 agent hours saved</description>
+    </item>
+    <item>
+      <title>How small companies use AI to run operations: a field guide</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/small-companies-ai-operations-field-guide</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/small-companies-ai-operations-field-guide</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Bookline's booking agents and our own swarm: what each proves, and where the numbers stop.</description>
+    </item>
+    <item>
+      <title>Technology as an Operations Moat for Lean Companies</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/technology-operations-moat</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/technology-operations-moat</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How a lean company builds an operations moat with technology: capture repeated work in owned workflows, and keep context and skills as they accumulate.</description>
+    </item>
+    <item>
+      <title>Which Self-Hosted Agent Platform Fits a Team</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/choose-self-hosted-agent-platform-for-teams</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/choose-self-hosted-agent-platform-for-teams</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A dated, sourced rule for a team buying a self-hosted agent platform: how six products differ on shared context and worker isolation.</description>
+    </item>
+    <item>
+      <title>How we got to 60% deterministic dreaming.</title>
+      <link>https://www.agent-swarm.dev/blog/our-agents-dream-every-night</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/our-agents-dream-every-night</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>We’ve been battle testing our new dreaming functionality for over a month. At this point, 26 of 41 steps are scripts.</description>
+    </item>
+    <item>
+      <title>$40m is the total Spanish OSS Exit Market.</title>
+      <link>https://www.agent-swarm.dev/blog/spain-open-source-companies-zero-unicorns</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/spain-open-source-companies-zero-unicorns</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>tl;dr: That's 0.05% vs US, and 0.13% vs EU. Is it because of investment?</description>
+    </item>
+    <item>
+      <title>Two small models triage every PR</title>
+      <link>https://www.agent-swarm.dev/blog/two-models-triage-every-pr</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/two-models-triage-every-pr</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Clairic and Jev triage every pull request, and a coding agent reviews only what they flag. About $0.02 and 30 seconds per PR, across 14 real PRs.</description>
+    </item>
+    <item>
+      <title>What if Devin is down?</title>
+      <link>https://www.agent-swarm.dev/blog/what-if-devin-is-down</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/what-if-devin-is-down</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Devin Oncall is one AI on-call vendor. Open Oncall adds a secondary: open source, self-hosted, any harness, any model.</description>
+    </item>
+    <item>
+      <title>Multiplayer AI: Definition, Distinctions, and Setup</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/multiplayer-ai</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/multiplayer-ai</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Multiplayer AI means several people using the same agents against one shared context, with identity, permissions and review. Here is how to set it up.</description>
+    </item>
+    <item>
+      <title>How to Avoid Vendor Lock-In for Coding Agents: A Layer-by-Layer Exit Test</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/avoid-coding-agent-lock-in</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/avoid-coding-agent-lock-in</guid>
+      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Coding-agent lock-in lives in the context layers, not the model. Audit eight layers, run the exit test, and keep memory and traces exportable.</description>
+    </item>
+    <item>
+      <title>We Deleted --resume: A Bounded Preamble Beats Session Resume</title>
+      <link>https://www.agent-swarm.dev/blog/deep-dive-context-preamble-session-resume</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/deep-dive-context-preamble-session-resume</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Why Agent Swarm dropped claude --resume and codex.resumeThread for an approximately 2,000-token context preamble that survives container restarts and harness re-routing.</description>
+    </item>
+    <item>
+      <title>Shared-Context AI Agents: Patterns, Risks, and Setup</title>
+      <link>https://www.agent-swarm.dev/blog/omnia/shared-context-ai-agents</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/omnia/shared-context-ai-agents</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+      <description>What shared-context AI agents are, how shared context differs from memory and private state, the risks, and how to run governed sharing.</description>
+    </item>
+    <item>
+      <title>Your Agents Write the Titles Your Trackers Read</title>
+      <link>https://www.agent-swarm.dev/blog/deep-dive-agent-artifacts-privacy-leak</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/deep-dive-agent-artifacts-privacy-leak</guid>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+      <description>An IMDEA audit of 9 AI chat services found trackers receiving titles, permalinks and screenshots, not just prompts. Agent swarms multiply those artifacts.</description>
+    </item>
+    <item>
+      <title>Self-Hosted AI Agent Platforms: 12 Options, Checked</title>
+      <link>https://www.agent-swarm.dev/blog/best-open-source-ai-agent-platforms-self-host</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/best-open-source-ai-agent-platforms-self-host</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Twelve self-hosted AI agent platforms. Eleven are open source, one is labeled source-available. Licenses and release dates checked November 2026.</description>
+    </item>
+    <item>
+      <title>A TLA+ Playbook for Your Scheduler, Queue or Retry Loop</title>
+      <link>https://www.agent-swarm.dev/blog/tla-plus-races-agent-swarm</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/tla-plus-races-agent-swarm</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Five steps, one prompt each: model a concurrent subsystem in TLA+, calibrate it on bugs you already fixed, turn every counterexample into a failing test, and keep the spec true with a daily swarm workflow. Our run found ten reproduced counterexamples across seven root causes in a day.</description>
+    </item>
+    <item>
+      <title>We Rebuilt Linear's “Loops updates” Clip as a Swarm Video in Eight Rounds</title>
+      <link>https://www.agent-swarm.dev/blog/linear-loops-video-replica</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/linear-loops-video-replica</guid>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Three video models read Linear's motion-design teaser; the two Gemini models called the 3D scene 2D until 7.5s. A frame-by-frame check caught it. The replica is 858 frames of Remotion and three.js, reviewed eight times.</description>
+    </item>
+    <item>
+      <title>TasteLabs Found Design Drift in Our Own Sites</title>
+      <link>https://www.agent-swarm.dev/blog/tastelabs-design-drift</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/tastelabs-design-drift</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Our landing sites had three amber ramps, 34 untokenized brand-color literals, and no BRAND.md files. One fix PR has merged; one is still open.</description>
+    </item>
+    <item>
+      <title>Multi-Agent Orchestration: The Production Architect's Guide</title>
+      <link>https://www.agent-swarm.dev/blog/multi-agent-orchestration</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/multi-agent-orchestration</guid>
+      <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Core components of a production AI agent architecture, from orchestrator to human escalation, mapped to Agent Swarm docs and operator responsibilities.</description>
+    </item>
+    <item>
+      <title>25 MIT-licensed open-source projects worth tracking for agent infrastructure</title>
+      <link>https://www.agent-swarm.dev/blog/25-foss-repos-agentic-infra</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/25-foss-repos-agentic-infra</guid>
+      <pubDate>Wed, 29 Jul 2026 00:00:00 GMT</pubDate>
+      <description>25 MIT-licensed agent-infrastructure repos with outsized, rising attention among 655 agent-swarm stargazers. Stars and activity checked 2026-10-10.</description>
+    </item>
+    <item>
+      <title>26 Tool Calls, One Script, $0.02: Measuring “Code Mode” in Production</title>
+      <link>https://www.agent-swarm.dev/blog/code-mode-token-savings</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/code-mode-token-savings</guid>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Our session rubric already tells agents: past ten items, write a script instead of N tool calls. We measured what that's worth on one production job, and where the savings stop.</description>
+    </item>
+    <item>
+      <title>An AI-Native Company OS Is Owned, Not Rented</title>
+      <link>https://www.agent-swarm.dev/blog/a-frontier-model-is-rented-a-swarm-is-owned</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/a-frontier-model-is-rented-a-swarm-is-owned</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 GMT</pubDate>
+      <description>An AI native company OS is owned, not rented: the durable IP is the learning loop on top of models — memory, skills, workflows, traces, agents.</description>
+    </item>
+    <item>
+      <title>Is Grep All You Need? What a New Paper Taught Us About Agent Memory</title>
+      <link>https://www.agent-swarm.dev/blog/is-grep-all-you-need-agent-memory</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/is-grep-all-you-need-agent-memory</guid>
+      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
+      <description>A PwC paper benchmarked grep against vector retrieval in agent harnesses. It matched the exact memory-search failure mode we had just fixed in Agent Swarm.</description>
+    </item>
+    <item>
+      <title>Right-sizing Your Agent Swarm: What Container CPU and RAM Graphs Are Really Telling You</title>
+      <link>https://www.agent-swarm.dev/blog/right-sizing-agent-swarm-containers</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/right-sizing-agent-swarm-containers</guid>
+      <pubDate>Sun, 07 Jun 2026 00:00:00 GMT</pubDate>
+      <description>A straight-line CPU climb and a coder worker stuck near 1.1 GB looked like production problems. They were metric interpretation traps. Here are the sizing numbers we actually run.</description>
+    </item>
+    <item>
+      <title>Script Workflows: Durable One-off Runs for Agent Work</title>
+      <link>https://www.agent-swarm.dev/blog/script-workflows-durable-one-off-runs</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/script-workflows-durable-one-off-runs</guid>
+      <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
+      <description>A workflow's power for one ad-hoc job: launch a TypeScript run, journal every step, replay instead of restarting, and compose the reusable swarm scripts every agent gets by default.</description>
+    </item>
+    <item>
+      <title>Parallel Agents in Production: Pools, Routing, Dependencies</title>
+      <link>https://www.agent-swarm.dev/blog/task-delegation-architecture</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/task-delegation-architecture</guid>
+      <pubDate>Mon, 30 Mar 2026 00:00:00 GMT</pubDate>
+      <description>How we run parallel agents in production: task pools, dependency graphs, and offer/accept routing across 6 agents. Lessons from 3,000+ tasks.</description>
+    </item>
+    <item>
+      <title>Openfort Hackathon: Teaching Agents to Pay</title>
+      <link>https://www.agent-swarm.dev/blog/openfort-hackathon</link>
+      <guid isPermaLink="true">https://www.agent-swarm.dev/blog/openfort-hackathon</guid>
+      <pubDate>Sat, 28 Feb 2026 00:00:00 GMT</pubDate>
+      <description>We shipped x402 payment capability into Agent Swarm — our AI agents can now autonomously pay for API services using crypto. Here's how we built it in a day.</description>
+    </item>
+  </channel>
+</rss>
